@@ -1,5 +1,5 @@
 function slowOperation() {
-  for (let i = 0; i < 10000; i++) {
+  for (let i = 0; i < 100; i++) {
     console.log("slowOperation running");
   }
 
@@ -13,6 +13,8 @@ function handlerFunction(output) {
   console.log("handler function running");
 }
 
-const output = slowOperation();
+setTimeout(slowOperation(), 0);
+
+// const output = slowOperation();
 
 handlerFunction(output);

@@ -1,18 +1,9 @@
-Node - is an interface to the v8 engine.
+SYNC EVENTS:
+local events - onClick={} onChange() etc
 
-        Browser - Chrome - engine (v8)
-            - javascript runtime
-            - console api
+ASYNC EVENTS:
 
-        Node js: - engine (v8)
-            - javascript runtime
-             - console api
-
-console.log('hello world') -> node.js -> v8
-
-                               interface
-
-                               secretary                                     ->   Manager
-                               Organizing:
-                                  important tasks (more) - Sync
-                                  important tasks (less) - Async Events - examples - timers & promises
+PROMISE{
+file system events - reading,writing,saving,delete a file.
+server events - GET,PUT,UPDATE,DELETE etc
+}
